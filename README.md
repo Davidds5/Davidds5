@@ -8,7 +8,7 @@ Além de desenvolver soluções para problemas reais do dia a dia, compartilho r
 
 ---
 
-## 🚀 SaaS & Produtos em Destaque
+## 🚀 SaaS & Produtos em Destaque no Ar
 
 ### 💳 Clovin Finanças — Gestão Orçamentária & Open Finance Brasil
 > **Problema & Solução:** O preenchimento manual de planilhas gera abandono e a falta de visibilidade sobre compras parceladas no cartão compromete a renda futura. A plataforma conecta contas e cartões automaticamente via Open Finance e projeta o orçamento mensal sob a regra dinâmica 50/30/20.
@@ -34,7 +34,7 @@ Além de desenvolver soluções para problemas reais do dia a dia, compartilho r
 - **Planejamento Orçamentário 50/30/20:** Alocação de renda dinâmica (Essenciais, Lazer, Futuro) com suporte a rendas extras e parser semântico para gastos em linguagem natural.
 - 🟢 **Status:** **Em produção para uso pessoal e convidados.**
 
-🌐 [**Acessar Produto no Ar (Live)**](https://projeto-financas-rouge.vercel.app) | 
+🌐 [**Acessar Produto no Ar (Live)**](https://projeto-financas-rouge.vercel.app)
 
 ---
 
@@ -46,7 +46,7 @@ Além de desenvolver soluções para problemas reais do dia a dia, compartilho r
 <img src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS_v4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
 <img src="https://img.shields.io/badge/Prisma_ORM_6-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
 <img src="https://img.shields.io/badge/PostgreSQL_Neon-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/JWT_HttpOnly-000000?style=for-the-badge"/>
@@ -60,33 +60,7 @@ Além de desenvolver soluções para problemas reais do dia a dia, compartilho r
 - **Governança de Sessão & Tolerância:** Cancelamento self-service com tolerância de arrependimento (15 min) e revogação instantânea de sessões administrativas via `tokenVersion`.
 - 🟢 **Status:** **Em produção para o cliente Wesley.**
 
-🌐 [**Acessar Produto no Ar (Live)**](https://barberpro-rose.vercel.app) | 
-
----
-
-### 🏗️ ObraSync — Gestão Visual de Obras & Portal do Cliente
-> **Problema & Solução:** Arquitetos e engenheiros de interiores perdiam horas respondendo clientes no WhatsApp e organizando fotos dispersas. O ObraSync centraliza o diário fotográfico com evolução ponderada de cronograma e portal do cliente em tempo real via Magic Link sem senha.
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prisma_ORM-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL_Neon-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge"/>
-
-</div>
-
-**Destaques de Engenharia & Segurança:**
-- **Multi-Tenant Estrito (Zero IDOR):** Isolamento de dados automatizado com *Prisma Client Extensions* cobrindo todos os sub-recursos da aplicação.
-- **Segurança Binária (AppSec):** Validação de arquivos por *Magic Bytes* no upload para prevenir spoofing de MIME types.
-- **Performance & Alta Carga:** Edge Caching CDN com SWR (< 30ms) homologado sob teste de estresse com 1.000 VUs concorrentes com atuação precisa de Rate Limiter.
-- **Portal do Cliente:** Link seguro e efêmero (Magic Link) sem atrito de login para acompanhamento direto no celular.
-- 🟢 **Status:** **Em produção no Render.**
-
-🌐 [**Acessar Produto no Ar (Live)**](https://obrasync-bf1t.onrender.com) | 
+🌐 [**Acessar Produto no Ar (Live)**](https://barberpro-rose.vercel.app)
 
 ---
 
@@ -113,7 +87,87 @@ Além de desenvolver soluções para problemas reais do dia a dia, compartilho r
 - **Qualidade & DevOps:** 17 migrations Flyway, suíte de testes automatizados com JUnit 5 e Mockito, containerização Docker multi-stage e documentação interativa Swagger.
 - 🟢 **Status:** **Em produção no Render.**
 
-🌐 [**Acessar Produto no Ar (Live)**](https://belasunhas.onrender.com) | 
+🌐 [**Acessar Produto no Ar (Live)**](https://belasunhas.onrender.com) | 📄 [**Documentação Swagger API**](https://manicure-api-vi63.onrender.com/swagger-ui/index.html)
+
+---
+
+### 🏗️ ObraSync — Gestão Visual de Obras & Portal do Cliente
+> **Problema & Solução:** Arquitetos e construtoras de interiores perdiam horas respondendo clientes no WhatsApp e organizando fotos dispersas de canteiro. O ObraSync centraliza o diário fotográfico com evolução ponderada de cronograma e portal do cliente em tempo real via Magic Link sem senha.
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prisma_ORM-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL_Neon-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
+<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge"/>
+
+</div>
+
+**Destaques de Engenharia & Segurança:**
+- **Multi-Tenant Estrito (Zero IDOR):** Isolamento de dados automatizado com *Prisma Client Extensions* cobrindo todos os sub-recursos da aplicação.
+- **Segurança Binária & AppSec:** Validação de uploads por *Magic Bytes* contra spoofing de extensões, rotas de cron timing-safe e proteção de PIN com bcrypt (salt 10).
+- **Performance & Alta Carga:** Edge Caching CDN com SWR (< 30ms) homologado sob teste de estresse de 1.000 VUs concorrentes e Rate Limiting ativo.
+- **Redesign Modular de Alto Contraste:** Interface técnica minimalista branca e cinza editorial desenhada sob medida para escritórios de arquitetura.
+- 🟢 **Status:** **Em produção no Render e Vercel.**
+
+🌐 [**Acessar Produto no Ar (Live)**](https://obrasync-bf1t.onrender.com)
+
+---
+
+### 📚 OrganizeEstudo — SaaS Multi-Usuário da Jornada 180 Dias & Pomodoro 60 FPS
+> **Problema & Solução:** Manter consistência no aprendizado autodidata de programação exige acompanhamento de metas, foco profundo e histórico real de horas estudadas. A plataforma estrutura cronogramas modulares, onboarding interativo em 5 passos e ambiente de imersão livre de distrações.
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prisma_ORM_6-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL_Neon-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Playwright_E2E-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
+<img src="https://img.shields.io/badge/Web_Audio_API-FF6600?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+
+</div>
+
+**Destaques de Engenharia & Segurança:**
+- **Pomodoro Fullscreen & Relógio Analógico a 60 FPS:** Ponteiro mecânico com varredura contínua sincronizado via `requestAnimationFrame`, síntese de áudio procedural com a Web Audio API (ruído marrom, tique-taque analógico e chimes sem arquivos de áudio externos), Wake Lock API para tela ligada e modo OLED.
+- **Governança & Zero Data Loss:** Algoritmo atômico de mesclagem determinística por chave canônica (`templateKey`), blindagem contra sobrescritas acidentais (`userEdited: true`) e snapshot preventivo em nuvem.
+- **Suíte de 36 Testes Automatizados E2E (Playwright):** Cobertura completa de cenários de concorrência, AppSec, rate-limit, PWA e integridade multi-viewport (mobile/desktop).
+- 🟢 **Status:** **Em produção na Vercel.**
+
+🌐 [**Acessar Produto no Ar (Live)**](https://organize-estudo.vercel.app)
+
+---
+
+### 🏋️ FitLog Pro — PWA Mobile-First de Treino Offline, Pirâmide & TACO
+> **Problema & Solução:** Na academia, conexões de celular costumam oscilar e apps comerciais de treino são inflados de propagandas ou cobranças. O FitLog Pro é um PWA 100% offline-first focado em uso com uma mão só, progressão de carga em pirâmide e registro nutricional da Tabela TACO.
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS_v3-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
+<img src="https://img.shields.io/badge/PWA_Offline-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+
+</div>
+
+**Destaques de Engenharia & Segurança:**
+- **Arquitetura 100% Offline-First:** PWA com Service Worker v1.1, persistência local reativa sem dependência de internet e permissão `navigator.storage.persist()` para proteção contra limpeza de cache.
+- **Gráficos SVG Fluidos em React Puro:** Renderização vetorial matemática de progressão (Carga Máxima, 1RM Epley, Volume Semanal) com 0 KB de bibliotecas pesadas e 60 FPS no mobile.
+- **Tabela de Séries Compacta & Stepper Tátil:** Linhas de ~52px com bottom sheet stepper para ajustes rápidos (`±1kg / ±2.5kg`), comparador em tempo real com histórico e selos automáticos de Recorde Pessoal (`PR 🏆`).
+- **Qualidade:** 28 testes automatizados em Vitest cobrindo cálculos metabólicos e lógicas de pirâmide.
+- 🟢 **Status:** **Em produção na Vercel.**
+
+🌐 [**Acessar Produto no Ar (Live)**](https://fitlog-pro-wb4p.vercel.app)
+
 ---
 
 ## 🛠️ Tech Stack & Competências
@@ -134,16 +188,18 @@ Além de desenvolver soluções para problemas reais do dia a dia, compartilho r
 <img src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS_v4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
+<img src="https://img.shields.io/badge/PWA_WebAPK-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white"/>
 <img src="https://img.shields.io/badge/Shadcn_UI-000000?style=for-the-badge"/>
 
 <br>
 
-### 🛡️ AppSec, Governança & Padrões
+### 🛡️ AppSec, Governança & Metodologias Ágeis
 <img src="https://img.shields.io/badge/Multi--Tenant_Architecture-4A154B?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Fail--Closed_Security-black?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/JWT_HttpOnly-000000?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Atomic_Concurrency-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Scrum_&_Kanban-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub_Projects-2088FF?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/WIP_Limit_Optimization-E36209?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/SOLID_&_Clean_Code-000000?style=for-the-badge"/>
 
 <br>
@@ -156,12 +212,13 @@ Além de desenvolver soluções para problemas reais do dia a dia, compartilho r
 
 <br>
 
-### 🧪 Testes, Qualidade & Integrações
+### 🧪 Testes, Qualidade & Áudio
+<img src="https://img.shields.io/badge/Playwright_E2E-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"/>
 <img src="https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Mockito-FFCA28?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"/>
+<img src="https://img.shields.io/badge/Web_Audio_API-FF6600?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Open_Finance_Brasil-008080?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
 
 <br>
 
